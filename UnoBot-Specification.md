@@ -14,12 +14,12 @@ To create a slack integration that allows us to play uno using slack's slash com
 
 ## Bot Functions:
 * List games
-** Shows games in the channel by status
+   * Shows games in the channel by status
 * Request new game
 * Add player to game
-** players can only ask to be added to games in "Preparing" status.
+    * players can only ask to be added to games in "Preparing" status.
 * Start game
-** Game can start if at least 2 players are in the game
+    * Game can start if at least 2 players are in the game
 * Resolve play and progress turns
 * Direct Message Player with their current hand of cards
 * End game
