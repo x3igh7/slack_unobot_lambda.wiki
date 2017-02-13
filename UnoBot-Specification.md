@@ -7,6 +7,10 @@ To create a slack integration that allows us to play uno using slack's slash com
 * S3
 
 ## User Commands:
+* list
+* new
+* add
+* create
 * start
 * join
 * play (card)
@@ -15,7 +19,7 @@ To create a slack integration that allows us to play uno using slack's slash com
 ## Bot Functions:
 * List games
    * Shows games in the channel by status
-* Request new game
+* create new game
 * Add player to game
     * players can only ask to be added to games in "Preparing" status.
 * Start game
