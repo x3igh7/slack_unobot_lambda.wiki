@@ -1,5 +1,6 @@
 Welcome to the slack_unobot_lambda wiki!
 
+[Specs](https://github.com/x3igh7/slack_unobot_lambda/wiki/UnoBot-Specification)
 
 ## Developer Notes
 These are some notes we acquire as we work.
